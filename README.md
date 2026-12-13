@@ -8,6 +8,21 @@ Tout le code est dans `lib/main.dart` :
 - `partieGrilleImage` : grille réactive (package responsive_grid).
 - `AlbumStreaming` : page de détails avec diffusions aléatoires.
 
+## Aperçu de l'application
+
+![Écran d'accueil](screenshots/accueil.png)
+![Écran de detail](screenshots/detail1.png)
+![Écran de detail](screenshots/detail2.png)
+![Écran de detail](screenshots/detail3.png)
+![Écran de detail](screenshots/detail4.png)
+
+
+
+
+## Schéma MVC
+
+![Schéma MVC](screenshots/schema_mvc.png)
+
 ## Exécution
 1. `flutter pub get`
 2. Placer les images dans `assets/images/`
