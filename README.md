@@ -10,7 +10,7 @@ Tout le code est dans `lib/main.dart` :
 
 ## Aperçu de l'application
 
-![Écran d'accueil](screenshots/accueil.png)
+![Écran de Accueil](screenshots/accueil.png)
 ![Écran de detail](screenshots/detail1.png)
 ![Écran de detail](screenshots/detail2.png)
 ![Écran de detail](screenshots/detail3.png)
@@ -18,10 +18,6 @@ Tout le code est dans `lib/main.dart` :
 
 
 
-
-## Schéma MVC
-
-![Schéma MVC](screenshots/schema_mvc.png)
 
 ## Exécution
 1. `flutter pub get`
